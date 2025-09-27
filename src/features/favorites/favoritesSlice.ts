@@ -1,7 +1,7 @@
 import { createSlice } from "@reduxjs/toolkit";
 import type { PayloadAction } from "@reduxjs/toolkit";
 
-type Favorite = {
+export type Favorite = {
   id: number;
   title: string;
 };
@@ -11,7 +11,7 @@ export interface FavoritesState {
 }
 
 const initialState: FavoritesState = {
-  items: [],
+  items: JSON.parse(localStorage.getItem("favorites") || "[]"),
 };
 
 export const favoriteSlice = createSlice({

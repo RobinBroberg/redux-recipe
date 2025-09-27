@@ -16,4 +16,3 @@ export const recipesApi = createApi({
 });
 
 export const { useSearchRecipesQuery, useGetRecipeByIdQuery } = recipesApi;
-

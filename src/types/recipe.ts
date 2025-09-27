@@ -5,7 +5,6 @@ export type Recipe = {
   difficulty?: string;
   mealType: string[];
   image?: string;
-
   caloriesPerServing?: number;
   servings?: number;
   ingredients?: string[];
